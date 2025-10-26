@@ -1,0 +1,43 @@
+{
+  "project_name": "AI Full-Stack Builder MVP",
+  "description": "Create a web platform that takes a single user prompt and automatically generates a full-stack app including backend, frontend, routing, authentication, code editor, and deployment. Use only free/open-source tools.",
+  "instructions": {
+    "backend": {
+      "description": "Generate backend code using ReARServer (if open-source) or GPT API. Include REST API endpoints based on prompt input. Use Node.js + Express or Next.js API routes. Include MongoDB schema or Firebase DB integration.",
+      "imports": ["express", "cors", "body-parser", "mongodb or firebase-admin"]
+    },
+    "frontend": {
+      "description": "Use React.js + Next.js to generate the frontend. Include pages, components, and UI that matches backend API. Include responsive layout using CSS or TailwindCSS.",
+      "imports": ["react", "react-dom", "next", "axios or fetch for API calls", "tailwindcss optional"]
+    },
+    "routing": {
+      "description": "Use React Router for frontend page navigation. For advanced users, allow Vue Router or SvelteKit Router as optional routes. Include dynamic routing for API-driven pages.",
+      "imports": ["react-router-dom"]
+    },
+    "code_editor": {
+      "description": "Integrate Monaco Editor to display backend/frontend code. Include live editing features. Include syntax highlighting for JavaScript, TypeScript, HTML, and CSS.",
+      "imports": ["monaco-editor", "react-monaco-editor"]
+    },
+    "authentication": {
+      "description": "Include user authentication using Firebase Auth or NextAuth.js. Include login, signup, logout, and session management.",
+      "imports": ["firebase/app", "firebase/auth", "next-auth/react"]
+    },
+    "deployment": {
+      "description": "Add configuration files for deployment using Vercel free tier. Include next.config.js, package.json scripts for build/start. Optional: Netlify configuration."
+    },
+    "prompt_logic": {
+      "description": "Create a function that parses the user prompt, identifies app type, backend requirements, frontend UI components, routing structure, and authentication type. Generate backend first, then frontend and routing based on backend. Ensure compatibility between all layers."
+    },
+    "editor_integration": {
+      "description": "Add a Monaco Editor panel that shows live backend and frontend code. Include buttons for 'Edit', 'Save', and 'Deploy'."
+    },
+    "deployment_script": {
+      "description": "Add one-click deployment script for Vercel. Include .vercel folder or vercel.json configuration. Optional: add Netlify deploy script."
+    },
+    "extras": {
+      "description": "Include error handling, basic UI design (header, footer, sidebar), responsive layout, and comments in code for clarity. All code must be modular and easy to expand."
+    }
+  },
+  "mvp_notes": "Use only free/open-source modules listed above. The website should be able to take a single prompt and generate backend, frontend, routing, authentication, code editor, and deploy-ready code automatically.",
+  "replit_instructions": "Upload this JSON as prompt to Replit. Make sure Replit is set to 'AI Generated Full Stack Project'. Provide Node.js + React environment. Allow network access for APIs. Include package.json dependencies from imports above."
+}

@@ -1,0 +1,56 @@
+{
+  "project_name": "AI Full-Stack Builder MVP",
+  "description": "Create a full-stack AI builder website from scratch. The website takes a single user prompt and automatically generates backend, frontend, routing, authentication, code editor, and deploy-ready app using only free/open-source tools.",
+  "instructions": {
+    "environment_setup": {
+      "description": "Set up Node.js + React environment with Next.js. Install all free/open-source dependencies from package.json. Include TailwindCSS for styling. Use Monaco Editor for live code editing. Ensure all scripts in package.json work correctly.",
+      "dependencies": [
+        "express", "body-parser", "cors", "mongodb", "firebase", 
+        "next", "react", "react-dom", "axios", "react-router-dom",
+        "monaco-editor", "react-monaco-editor", "tailwindcss", "next-auth"
+      ]
+    },
+    "backend": {
+      "description": "Create backend using Node.js + Express or Next.js API routes. Backend should handle REST API endpoints dynamically based on user prompt. Include database integration with MongoDB or Firebase (free tier). Include authentication endpoints if needed. Include error handling and modular code structure.",
+      "imports": ["express", "cors", "body-parser", "mongodb or firebase-admin"]
+    },
+    "frontend": {
+      "description": "Create frontend using React.js + Next.js. Include pages, components, responsive layout, and UI that matches backend endpoints. Implement dynamic page rendering based on API. Use TailwindCSS for styling. Include buttons, forms, tables, and modals if required by prompt.",
+      "imports": ["react", "react-dom", "next", "axios or fetch", "tailwindcss"]
+    },
+    "routing": {
+      "description": "Integrate routing using React Router for SPA navigation. Optionally include Vue Router or SvelteKit Router if requested. Ensure dynamic routes for backend-driven pages. Include navigation bar and dynamic links.",
+      "imports": ["react-router-dom"]
+    },
+    "authentication": {
+      "description": "Implement full authentication using Firebase Auth or NextAuth.js. Include signup, login, logout, session management, password reset, and user verification. Connect authentication to backend APIs where needed.",
+      "imports": ["firebase/app", "firebase/auth", "next-auth/react"]
+    },
+    "code_editor": {
+      "description": "Integrate Monaco Editor in frontend to display backend and frontend code. Include live editing, syntax highlighting for JS, TS, HTML, CSS. Include 'Edit', 'Save', 'Deploy' buttons that interact with deployment scripts.",
+      "imports": ["monaco-editor", "react-monaco-editor"]
+    },
+    "prompt_logic": {
+      "description": "Create a prompt parser function that reads user input, detects app type, backend needs, frontend structure, routing, authentication type, and deployment preferences. Generate backend first, then frontend, then routing, authentication, and editor integration based on backend. Validate prompt and provide fallback for ambiguous input."
+    },
+    "deployment": {
+      "description": "Add deployment configuration for Vercel (free tier). Include vercel.json or Next.js config. Include build/start scripts. Optionally add Netlify deployment files. Ensure deployment works for both frontend and backend."
+    },
+    "extras": {
+      "description": "Include error handling, comments in code, modular file structure, responsive design, header/footer/sidebar components, loading states, and clean UI. Make the project easily extendable. Include README.md with setup instructions."
+    }
+  },
+  "folder_structure": {
+    "backend": "server.js or api folder (Next.js API routes)",
+    "frontend": {
+      "pages": [],
+      "components": [],
+      "styles": []
+    },
+    "editor": "Monaco Editor integration files",
+    "auth": "firebase.js or nextauth.js",
+    "config": "package.json, next.config.js, tailwind.config.js, vercel.json"
+  },
+  "example_user_prompt": "Create a social media web app with login, user profiles, posts, likes, comments. Backend with MongoDB or Firebase, frontend with React + Next.js, routing with React Router. Include Monaco Editor to edit code. Deploy to Vercel. Use free/open-source tools only.",
+  "replit_instructions": "Upload this JSON to Replit AI. Set environment as Node.js + React (Next.js). Allow network access. Replit should install dependencies from package.json. Generate full project with backend, frontend, routing, authentication, Monaco Editor integration, and deploy-ready scripts automatically."
+}

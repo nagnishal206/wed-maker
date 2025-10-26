@@ -1,0 +1,38 @@
+{
+  "project_name": "AI Full-Stack Builder MVP",
+  "description": "A web platform that takes a single user prompt and generates a full-stack app automatically, including backend, frontend, routing, authentication, code editor, and deployment. The website must include all UI elements, interactive buttons, and step-by-step workflow.",
+  "instructions": {
+    "landing_page": {
+      "description": "Create a landing page with a header, main input area, and a 'Generate App' button. The header should display the platform name. Below the header, include a textarea or input field for the user prompt. Include a button labeled 'Generate App' which triggers the app-building process. Display instructions below input explaining the prompt format."
+    },
+    "prompt_flow": {
+      "description": "Once the user clicks 'Generate App', validate the prompt. If prompt is empty, show an error message: 'Please enter a valid prompt.' If the prompt is ambiguous, show a modal asking for clarification. Once validated, start backend generation."
+    },
+    "backend_generation": {
+      "description": "Generate backend first using Node.js + Express or Next.js API routes. Create endpoints dynamically based on the prompt. Include MongoDB or Firebase DB integration. Show a progress bar indicating 'Backend generation in progress...' Once backend is ready, display a green checkmark and message 'Backend ready.' Include a button labeled 'View Backend Code' that opens the Monaco Editor for backend."
+    },
+    "frontend_generation": {
+      "description": "After backend is generated, automatically generate frontend using React + Next.js. Create pages, components, and layout that connects to backend endpoints. Show a progress bar: 'Generating frontend...' Once ready, display 'Frontend ready' with green checkmark. Include a button 'View Frontend Code' that opens Monaco Editor for frontend code."
+    },
+    "routing_setup": {
+      "description": "Automatically add React Router for SPA navigation. Include dynamic routes matching backend endpoints. Show a panel listing all routes with option to edit. Include 'Preview App' button to open live frontend connected to backend."
+    },
+    "authentication_setup": {
+      "description": "Include Firebase Auth or NextAuth.js authentication. Implement login, signup, logout, session management, password reset. Show a tab in UI for authentication setup with 'Test Login' button. Display validation messages on incorrect login."
+    },
+    "code_editor_integration": {
+      "description": "Integrate Monaco Editor. Include two tabs: 'Backend' and 'Frontend'. Add buttons: 'Edit', 'Save', 'Deploy'. Syntax highlighting for JS, TS, HTML, CSS. Changes made in editor should update live preview if user clicks 'Preview App'."
+    },
+    "deployment_integration": {
+      "description": "Include a button 'Deploy App'. When clicked, prepare deployment to Vercel (free tier). Show progress bar 'Deploying...' Once done, show success message with link: 'App deployed successfully! Visit here: [URL]'"
+    },
+    "extras": {
+      "description": "Include responsive layout, header/footer/sidebar. Include loading animations for generation steps. Include a clear step-by-step progress panel showing: 1) Validate prompt, 2) Backend generation, 3) Frontend generation, 4) Routing setup, 5) Authentication setup, 6) Code editor ready, 7) Deployment ready. All buttons and actions must be functional."
+    },
+    "folder_structure": {
+      "description": "Create folders: /backend (server.js or API routes), /frontend (pages, components, styles), /editor (Monaco Editor integration), /auth (Firebase or NextAuth.js setup), /config (package.json, next.config.js, tailwind.config.js, vercel.json)"
+    },
+    "example_user_prompt": "Create a social media web app with login, user profiles, posts, likes, comments. Backend with MongoDB or Firebase, frontend with React + Next.js, routing with React Router. Include Monaco Editor to edit backend/frontend code. Deploy to Vercel. Use free/open-source tools only."
+  },
+  "replit_instructions": "Upload this JSON to Replit AI. Set environment as Node.js + React (Next.js). Allow network access. Replit should generate full project with all folders, backend, frontend, routing, authentication, Monaco Editor integration, step-by-step buttons and progress panels, and deploy-ready scripts automatically."
+}

@@ -1,0 +1,55 @@
+{
+  "project_name": "AI Full-Stack Builder MVP",
+  "description": "A web platform that takes a single user prompt and automatically generates a full-stack app including backend, frontend, routing, authentication, live code editor, and deployment. The website includes all UI elements, buttons, progress indicators, and interactive workflow using only free/open-source tools.",
+  "instructions": {
+    "landing_page": {
+      "description": "Display a header with platform name 'AI Full-Stack Builder'. Below it, add a textarea labeled 'Enter your app prompt here' and a button 'Generate App'. Add a small instructions text: 'Describe the app you want to generate. Example: Create a social media web app with login, posts, likes, comments.'"
+    },
+    "prompt_validation": {
+      "description": "On clicking 'Generate App', validate input. If empty, show red error: 'Please enter a valid prompt'. If ambiguous, show a modal: 'Please clarify your requirements.' If valid, display a progress panel showing 7 steps: Validate Prompt, Backend Generation, Frontend Generation, Routing Setup, Authentication Setup, Code Editor Ready, Deployment Ready."
+    },
+    "backend_generation": {
+      "description": "Generate backend first using Node.js + Express or Next.js API routes. Include endpoints based on prompt. Integrate MongoDB or Firebase free-tier database. Show a progress bar 'Backend generation in progress...'. Once done, show green checkmark and message 'Backend ready'. Add button 'View Backend Code' which opens Monaco Editor tab for backend."
+    },
+    "frontend_generation": {
+      "description": "Automatically generate frontend with React + Next.js. Create pages, components, layout connecting to backend endpoints. Show progress bar 'Frontend generation in progress...'. Once ready, display 'Frontend ready' with green checkmark. Add button 'View Frontend Code' opening Monaco Editor frontend tab. Include responsive UI using TailwindCSS."
+    },
+    "routing_setup": {
+      "description": "Add dynamic routing with React Router. List all routes in a panel with editable links. Include button 'Preview App' to open live frontend connected to backend."
+    },
+    "authentication_setup": {
+      "description": "Integrate authentication using Firebase Auth or NextAuth.js. Implement signup, login, logout, password reset, and session management. Add tab 'Authentication' with form fields and a 'Test Login' button. Display validation messages on incorrect credentials."
+    },
+    "code_editor_integration": {
+      "description": "Integrate Monaco Editor with two tabs: 'Backend' and 'Frontend'. Include buttons: 'Edit', 'Save', 'Deploy'. Changes in editor update live preview when 'Preview App' clicked. Include syntax highlighting for JS, TS, HTML, CSS."
+    },
+    "deployment_integration": {
+      "description": "Include button 'Deploy App'. When clicked, show progress bar 'Deploying to Vercel...'. Once complete, show message 'App deployed successfully! Visit here: [URL]'. Include vercel.json or Next.js config for free deployment."
+    },
+    "extras": {
+      "description": "Show overall step-by-step progress panel with all 7 steps. Include loading animations. Modular code structure. Responsive design with header, footer, sidebar. Comments in code for clarity. Include README.md with setup instructions."
+    },
+    "folder_structure": {
+      "backend": "server.js or api routes (Next.js)",
+      "frontend": {
+        "pages": [],
+        "components": [],
+        "styles": []
+      },
+      "editor": "Monaco Editor integration files",
+      "auth": "firebase.js or nextauth.js setup",
+      "config": ["package.json", "next.config.js", "tailwind.config.js", "vercel.json"]
+    },
+    "example_user_prompt": "Create a social media web app with login, user profiles, posts, likes, comments. Backend with MongoDB or Firebase, frontend with React + Next.js, routing with React Router. Include Monaco Editor to edit code. Deploy to Vercel. Use free/open-source tools only."
+  },
+  "ui_buttons_and_behavior": {
+    "landing_page": ["Generate App button triggers prompt validation and starts backend generation."],
+    "backend_tab": ["View Backend Code opens Monaco Editor backend tab."],
+    "frontend_tab": ["View Frontend Code opens Monaco Editor frontend tab."],
+    "routing_panel": ["Preview App opens live app preview."],
+    "auth_tab": ["Test Login button validates user credentials against backend."],
+    "editor": ["Edit updates code, Save saves changes, Deploy triggers deployment script."],
+    "deploy_button": ["Shows progress bar, then success message with URL link."]
+  },
+  "replit_instructions": "Upload this JSON to Replit AI. Set environment as Node.js + React (Next.js). Install dependencies from package.json: express, body-parser, cors, mongodb, firebase, react, react-dom, next, axios, react-router-dom, monaco-editor, react-monaco-editor, tailwindcss, next-auth. Generate full project automatically with backend, frontend, routing, authentication, Monaco Editor integration, buttons, step-by-step progress panel, and deploy-ready scripts."
+}

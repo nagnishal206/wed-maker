@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862103244886",
+    "project_id": "meena-website",
+    "storage_bucket": "meena-website.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862103244886:android:268645b91a7833d25babf7",
+        "android_client_info": {
+          "package_name": "Menna_18.company"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAneAtlXoRsHJFGarMp_rPL2LrwCbpJZVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
